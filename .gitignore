@@ -1,0 +1,56 @@
+# ---- Office / WPS 临时与锁文件 ----
+~$*
+*.tmp
+*.temp
+.wps*
+*.dwl
+*.dwl2
+*.lck
+
+# ---- 操作系统垃圾文件 ----
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.lnk
+
+# ---- 编辑器与 IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# ---- 构建产物与中间文件 ----
+build/
+out/
+dist/
+target/
+*.o
+*.a
+*.so
+*.so.*
+*.ko
+*.pyc
+__pycache__/
+node_modules/
+
+# ---- 文档导出中间稿与渲染缓存 ----
+*.pdf.tmp
+render/
+preview/
+stage*/
+
+# ---- 日志与临时输出 ----
+logs/
+*.log
+*.bak
+*.orig
+*.rej
+
+# ---- 操作系统目录元数据 ----
+.cache/
+.local/
