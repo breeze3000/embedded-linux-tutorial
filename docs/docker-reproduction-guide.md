@@ -2,7 +2,7 @@
 
 > 本文档由 `embedded-linux-labs` 仓库中的真实执行记录（`logs/` 下 P0–P9 日志、`scripts/` 下脚本）反推重写，
 > 所有命令、路径、版本号、校验和、镜像尺寸均取自对应日志原文，不含占位路径与占位链接。
-> 文档对应仓库状态：`/home/breezy/embedded-linux-labs`（WSL2 Ubuntu 22.04），总占用约 20 GB。
+> 文档对应仓库状态：`~/embedded-linux-labs`（WSL2 Ubuntu 22.04），总占用约 20 GB。
 
 ---
 
